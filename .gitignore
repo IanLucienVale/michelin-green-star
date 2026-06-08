@@ -1,0 +1,14 @@
+# Database (58 MB — exceeds GitHub's 50 MB limit)
+michelin.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# macOS
+.DS_Store
